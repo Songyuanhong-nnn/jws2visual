@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+runtime/
+jws_reader.cfg
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="from binary to curve">
+<defs>
+<linearGradient id="fgbg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#0a1020"/>
+<stop offset="100%" stop-color="#12102a"/>
+</linearGradient>
+<linearGradient id="fline" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#ffd479"/>
+<stop offset="50%" stop-color="#6fe3ff"/>
+<stop offset="100%" stop-color="#8b7bff"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="320" rx="18" fill="url(#fgbg)"/>
+<rect x="60" y="70" width="300" height="180" rx="14" fill="#0d1830" stroke="#2b3f66" stroke-width="1.2"/>
+<text x="86" y="100" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9db4d8">danbai.jws · 3,548 bytes</text>
+<text x="86" y="126" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#6fe3ff">4C 7E 53 20</text>
+<text x="86" y="148" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#8fb6ff">03 00  8D 00 00 00</text>
+<text x="86" y="170" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#8fb6ff">00 E0 70 40  00 00 69 40</text>
+<text x="86" y="192" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#8fb6ff">00 00 00 00 00 00 E0 BF</text>
+<text x="86" y="214" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#ffd479">9C 06 00 00 00 00 00 00</text>
+<text x="86" y="236" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#6fe3ff">2A 97 03 C0  6A 37 06 C0</text>
+<line x1="384" y1="160" x2="566" y2="160" stroke="#7b6bff" stroke-width="2"/>
+<path d="M 566 160 L 552 152 L 552 168 Z" fill="#8b7bff"/>
+<text x="475" y="146" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6f86a8">parse 0x740</text>
+<rect x="610" y="70" width="510" height="180" rx="14" fill="#0d1830" stroke="#2b3f66" stroke-width="1.2"/>
+<line x1="640" y1="236" x2="1090" y2="236" stroke="#33456b" stroke-width="1"/>
+<line x1="640" y1="108" x2="640" y2="236" stroke="#33456b" stroke-width="1"/>
+<path d="M 1090.00 108.23 L 1086.79 108.34 L 1083.57 108.35 L 1080.36 108.31 L 1077.14 108.36 L 1073.93 108.34 L 1070.71 108.32 L 1067.50 108.26 L 1064.29 108.29 L 1061.07 108.30 L 1057.86 108.27 L 1054.64 108.24 L 1051.43 108.21 L 1048.21 108.10 L 1045.00 108.03 L 1041.79 108.02 L 1038.57 108.03 L 1035.36 108.00 L 1032.14 108.03 L 1028.93 108.03 L 1025.71 108.06 L 1022.50 108.08 L 1019.29 108.04 L 1016.07 108.06 L 1012.86 108.08 L 1009.64 108.10 L 1006.43 108.13 L 1003.21 108.11 L 1000.00 108.06 L 996.79 108.13 L 993.57 108.18 L 990.36 108.22 L 987.14 108.25 L 983.93 108.40 L 980.71 108.50 L 977.50 108.60 L 974.29 108.62 L 971.07 108.78 L 967.86 108.88 L 964.64 109.01 L 961.43 109.25 L 958.21 109.48 L 955.00 109.66 L 951.79 109.91 L 948.57 110.32 L 945.36 110.66 L 942.14 110.99 L 938.93 111.38 L 935.71 111.80 L 932.50 112.35 L 929.29 112.92 L 926.07 113.54 L 922.86 114.28 L 919.64 115.08 L 916.43 115.92 L 913.21 116.88 L 910.00 117.84 L 906.79 118.77 L 903.57 119.73 L 900.36 120.76 L 897.14 121.84 L 893.93 122.98 L 890.71 124.23 L 887.50 125.50 L 884.29 126.86 L 881.07 128.17 L 877.86 129.46 L 874.64 130.86 L 871.43 132.28 L 868.21 133.69 L 865.00 135.29 L 861.79 136.99 L 858.57 138.72 L 855.36 140.43 L 852.14 142.16 L 848.93 143.88 L 845.71 145.55 L 842.50 147.22 L 839.29 148.85 L 836.07 150.50 L 832.86 152.22 L 829.64 153.76 L 826.43 155.31 L 823.21 156.80 L 820.00 158.26 L 816.79 159.70 L 813.57 161.08 L 810.36 162.41 L 807.14 163.81 L 803.93 165.07 L 800.71 166.34 L 797.50 167.60 L 794.29 168.92 L 791.07 169.86 L 787.86 170.91 L 784.64 171.90 L 781.43 172.83 L 778.21 173.49 L 775.00 174.32 L 771.79 175.10 L 768.57 175.89 L 765.36 176.46 L 762.14 176.99 L 758.93 177.71 L 755.71 178.11 L 752.50 178.34 L 749.29 178.47 L 746.07 178.91 L 742.86 179.12 L 739.64 179.22 L 736.43 179.66 L 733.21 180.27 L 730.00 180.24 L 726.79 180.63 L 723.57 180.90 L 720.36 180.84 L 717.14 180.63 L 713.93 180.13 L 710.71 180.74 L 707.50 180.32 L 704.29 179.71 L 701.07 178.71 L 697.86 178.53 L 694.64 178.22 L 691.43 178.04 L 688.21 177.01 L 685.00 175.54 L 681.79 171.68 L 678.57 166.01 L 675.36 165.72 L 672.14 156.44 L 668.93 155.55 L 665.71 178.59 L 662.50 190.78 L 659.29 196.05 L 656.07 198.66 L 652.86 207.86 L 649.64 210.93 L 646.43 207.38 L 643.21 233.19 L 640.00 236.00" fill="none" stroke="url(#fline)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="643" y="248" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6f86a8">200 nm</text>
+<text x="1090" y="248" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6f86a8">270 nm</text>
+<text x="640" y="100" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9db4d8">141 points · CD / HT / Abs</text>
+<rect x="640.0" y="270" width="132.8" height="28" rx="14" fill="#ffffff" fill-opacity="0.07" stroke="#6fe3ff" stroke-opacity="0.30"/>
+<text x="706.4" y="289" text-anchor="middle" font-size="12" fill="#a8c6ef" font-family="Segoe UI, Helvetica, Arial, sans-serif">PNG · 300 dpi</text>
+<rect x="784.8" y="270" width="117.6" height="28" rx="14" fill="#ffffff" fill-opacity="0.07" stroke="#6fe3ff" stroke-opacity="0.30"/>
+<text x="843.6" y="289" text-anchor="middle" font-size="12" fill="#a8c6ef" font-family="Segoe UI, Helvetica, Arial, sans-serif">CSV · UTF-8</text>
+<rect x="914.4" y="270" width="117.6" height="28" rx="14" fill="#ffffff" fill-opacity="0.07" stroke="#6fe3ff" stroke-opacity="0.30"/>
+<text x="973.2" y="289" text-anchor="middle" font-size="12" fill="#a8c6ef" font-family="Segoe UI, Helvetica, Arial, sans-serif">Excel · TNR</text>
+</svg>
